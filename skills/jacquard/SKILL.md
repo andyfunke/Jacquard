@@ -54,3 +54,6 @@ For each row append its evidence references, actual observation, control results
 Report satisfied, contradicted, open and inapplicable counts alongside the full row inventory. Do not average away a required failure. The requested endpoint is demonstrated only when every applicable duty is satisfied, shared constraints hold, every exclusion is justified and no material discrepancy remains. A permitted partial shipment carries its open and contradicted rows forward.
 
 On repair preserve the original rubric. Recheck the affected closure, shared constraints and protected neighbors. On authorized amendment link old and new versions, record the changed decisions, invalidate affected evidence and reject stale returns. Store findings in Supergit when present or a declared standalone journal. Return the rubric, coverage index, exclusions, findings and unresolved questions to the exact caller.
+
+## CC-01.1 · Convergence recovery
+For convergence recovery return the promise, required recipient effect, independent controls and any reserved question to Horus for the saved crossing. Preserve caller, attempt, evidence and program.
