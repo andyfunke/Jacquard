@@ -36,7 +36,7 @@ Freeze expected outcomes and their sources before evaluation. Use the host's imm
 
 ## 3. Carry the rubric through work
 
-In RHA 7.1 consume Galileo's comparison frame (P50) and Hecate's alternatives (P51). Produce the receiver agreement at P52 for Lovelace to schedule at P53 and Trismegistus to challenge at P54. A refined prompt at P55 returns to P52 for review. The Agent may consult the rubric throughout. Nexus supplies the applicable conditions. Superrunner dispatches authorized work. Jacquard neither dispatches nor grants approval.
+Produce the receiver agreement for Lovelace to schedule and Trismegistus to challenge. A refined prompt returns here for review. The Agent may consult the rubric throughout. Nexus supplies the applicable conditions. Superrunner dispatches authorized work. Jacquard neither dispatches nor grants approval.
 
 At every handoff attach the row IDs, authority revision and evidence references. For every required effect trace the chain from the clause through the chosen representation to actual consumption. Mark the first missing or contradictory edge. A planned test, a generated file, a green build and a sent message each establish only their own event.
 
